@@ -1,0 +1,88 @@
+{
+  "user": "Abhi-109",
+  "name": "Abhishek S",
+  "display_name": "ABHISHEK",
+  "location": "Bangalore, India",
+  "title": "AI \u00b7 Data \u00b7 Software Engineering",
+  "intro": "Building intelligent tools that make complex systems easier to understand.",
+  "philosophy": "Learn \u2192 Build \u2192 Measure \u2192 Improve",
+  "canvas_width": 900,
+  "hero": { "columns": 50, "duration": 16 },
+  "about": [
+    { "hash": "a3f9c1e", "msg": "(HEAD \u2192 main) building Constellate and CodeLens" },
+    { "hash": "7b2d84a", "msg": "mapping scientific research through AI and semantic embeddings" },
+    { "hash": "5e91f03", "msg": "visualizing code execution and programming internals" },
+    { "hash": "c04a77d", "msg": "engineering data-driven solutions using Python and SQL" },
+    { "hash": "91bd2e6", "msg": "exploring machine learning and interactive visualization" },
+    { "hash": "0000001", "msg": "init: MCA and developer journey" }
+  ],
+  "stack_rows": [
+    { "label": "languages + frontend", "icons": [
+      ["python", "Python"], ["javascript", "JavaScript"], ["c", "C"],
+      ["react", "React"], ["nextdotjs", "Next.js"], ["vite", "Vite"],
+      ["html5", "HTML5"], ["css", "CSS3"]
+    ]},
+    { "label": "ai + data", "icons": [
+      ["scikitlearn", "Scikit-learn"], ["pandas", "Pandas"], ["numpy", "NumPy"],
+      ["streamlit", "Streamlit"], ["googlegemini", "Gemini"], ["jupyter", "Jupyter"]
+    ]},
+    { "label": "data + tools", "icons": [
+      ["mysql", "MySQL"], ["postgresql", "PostgreSQL"], ["supabase", "Supabase"],
+      ["sqlite", "SQLite"], ["git", "Git"], ["github", "GitHub"],
+      ["githubactions", "Actions"], ["vercel", "Vercel"]
+    ]}
+  ],
+  "language_display": { "Jupyter Notebook": "Jupyter" },
+  "projects": [
+    { "n": "01", "slug": "constellate", "name": "Constellate",
+      "category": "AI & Research Intelligence",
+      "description": "An AI-powered research discovery platform that turns academic papers into an interactive constellation of topics, relationships and trends.",
+      "tech": "Python \u00b7 Next.js \u00b7 FastEmbed \u00b7 UMAP \u00b7 HDBSCAN \u00b7 Supabase \u00b7 pgvector \u00b7 Gemini \u00b7 Groq",
+      "repo": "constellate", "url": "https://github.com/Abhi-109/constellate",
+      "live": "https://constellate-orcin.vercel.app" },
+    { "n": "02", "slug": "codelens", "name": "CodeLens",
+      "category": "Developer Tools & Education",
+      "description": "An interactive code execution visualizer that makes programming internals understandable through step-by-step traces and call-stack views.",
+      "tech": "Python \u00b7 JavaScript \u00b7 React \u00b7 Pyodide \u00b7 Web Workers \u00b7 SVG",
+      "repo": "codelens", "url": "https://github.com/Abhi-109/codelens",
+      "live": "https://codelens-mocha.vercel.app" },
+    { "n": "03", "slug": "olist-sql-analytics", "name": "Olist E-Commerce SQL Analytics",
+      "category": "SQL & Business Intelligence",
+      "description": "Relational database analysis of e-commerce data to uncover meaningful business and operational insights.",
+      "tech": "MySQL \u00b7 SQL \u00b7 CTEs \u00b7 window functions",
+      "repo": "olist-sql-analytics", "url": "https://github.com/Abhi-109/olist-sql-analytics",
+      "live": null },
+    { "n": "04", "slug": "last-mile-route-deviation-analytics", "name": "Last-Mile Route Deviation Analytics",
+      "category": "Logistics & Data Analytics",
+      "description": "Analyzing planned versus actual delivery routes to identify deviations and operational inefficiencies.",
+      "tech": "Python \u00b7 Pandas \u00b7 Power BI \u00b7 feature engineering",
+      "repo": "last-mile-route-deviation-analytics", "url": "https://github.com/Abhi-109/last-mile-route-deviation-analytics",
+      "live": null },
+    { "n": "05", "slug": "Retail-Sales-Forecasting", "name": "Retail Sales Forecasting",
+      "category": "Predictive Analytics",
+      "description": "A data-driven forecasting project exploring retail sales patterns and future demand.",
+      "tech": "Python",
+      "repo": "Retail-Sales-Forecasting", "url": "https://github.com/Abhi-109/Retail-Sales-Forecasting",
+      "live": null },
+    { "n": "06", "slug": "Abhi-109.github.io", "name": "Personal Portfolio",
+      "category": "Web & Software",
+      "description": "Personal portfolio: data analysis, machine learning and software projects.",
+      "tech": "TypeScript",
+      "repo": "Abhi-109.github.io", "url": "https://github.com/Abhi-109/Abhi-109.github.io",
+      "live": "https://abhishekportfolio-orcin.vercel.app" }
+  ],
+  "themes": {
+    "dark": {
+      "bg": "#09090D", "border": "#21262D", "text": "#E6EDF3", "dim": "#8B949E",
+      "accent": "#FF2424",
+      "levels": ["#21090C", "#450A0A", "#7F1D1D", "#DC2626", "#FF3838"],
+      "portrait_shades": ["#650D0D", "#7F1D1D", "#B91C1C", "#DC2626", "#FF3838"]
+    },
+    "light": {
+      "bg": "#FFFFFF", "border": "#D8DEE4", "text": "#1F2328", "dim": "#656D76",
+      "accent": "#FF2424",
+      "levels": ["#FAEBEC", "#F5C6C6", "#EE8A8A", "#E03A3A", "#B91C1C"],
+      "portrait_shades": ["#650D0D", "#7F1D1D", "#B91C1C", "#DC2626", "#FF3838"]
+    }
+  }
+}
