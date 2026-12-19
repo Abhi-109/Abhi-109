@@ -2,59 +2,104 @@
  "user": {
   "login": "Abhi-109",
   "name": "Abhishek S",
-  "avatar_url": "https://avatars.githubusercontent.com/u/183963989?v=4",
+  "avatar_url": "https://avatars.githubusercontent.com/u/183963989?u=7aade5c6d5cb73e12cb292777dbc07204284df37&v=4",
   "location": "Bangalore",
   "public_repos": 16
  },
  "stats": {
-  "commits": 335,
-  "prs": 8,
+  "commits": 332,
+  "prs": 0,
   "issues": 0,
   "stars": 1,
   "repos": 16,
-  "period": "commits: last 365 days · PRs/issues: all-time"
+  "period": "last 365 days"
  },
  "languages": {
-  "TypeScript": 163465,
-  "CSS": 396945,
+  "Jupyter Notebook": 2612329,
+  "Python": 522193,
   "HTML": 113013,
-  "Python": 492689,
-  "PLpgSQL": 12749,
+  "CSS": 456410,
   "JavaScript": 2554390,
-  "Jupyter Notebook": 2612329
+  "TypeScript": 237392,
+  "PLpgSQL": 12749
  },
  "repos": [
   {
-   "name": "Abhi-109.github.io",
-   "description": "Personal portfolio: data analysis, machine learning and software projects",
-   "url": "https://github.com/Abhi-109/Abhi-109.github.io",
-   "homepage": "https://abhishekportfolio-orcin.vercel.app",
+   "name": "Code-Exploration",
+   "description": "",
+   "url": "https://github.com/Abhi-109/Code-Exploration",
+   "homepage": "",
    "stars": 0,
    "forks": 0,
-   "language": "TypeScript"
+   "language": "Jupyter Notebook"
   },
   {
-   "name": "constellate",
-   "description": "Map the night sky of research: daily arXiv papers, embedded, clustered into topics, and shown on an interactive star-map, with a weekly AI digest.",
-   "url": "https://github.com/Abhi-109/constellate",
-   "homepage": "https://constellate-orcin.vercel.app",
+   "name": "Resume_Job_matcher",
+   "description": "",
+   "url": "https://github.com/Abhi-109/Resume_Job_matcher",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "language": "Jupyter Notebook"
+  },
+  {
+   "name": "JobConnect-Frontend",
+   "description": "",
+   "url": "https://github.com/Abhi-109/JobConnect-Frontend",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "language": "HTML"
+  },
+  {
+   "name": "Retail-Sales-Forecasting",
+   "description": "",
+   "url": "https://github.com/Abhi-109/Retail-Sales-Forecasting",
+   "homepage": "",
+   "stars": 1,
+   "forks": 0,
+   "language": "Python"
+  },
+  {
+   "name": "olist-sql-analytics",
+   "description": "SQL analytics project on e-commerce transactions focusing on customer behavior, revenue trends, and business performance using MySQL.",
+   "url": "https://github.com/Abhi-109/olist-sql-analytics",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "language": null
+  },
+  {
+   "name": "last-mile-route-deviation-analytics",
+   "description": "Analysis of planned vs actual last-mile delivery routes to quantify efficiency loss and operational deviations.",
+   "url": "https://github.com/Abhi-109/last-mile-route-deviation-analytics",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "language": "Jupyter Notebook"
+  },
+  {
+   "name": "Abhi-109",
+   "description": "",
+   "url": "https://github.com/Abhi-109/Abhi-109",
+   "homepage": "",
    "stars": 0,
    "forks": 0,
    "language": "Python"
   },
   {
-   "name": "Pulse-Heap",
-   "description": "",
-   "url": "https://github.com/Abhi-109/Pulse-Heap",
-   "homepage": "https://abhi-109.github.io/Pulse-Heap/",
+   "name": "supplier-quality-logistics-analytics",
+   "description": "Data analytics project focused on supplier quality and logistics operations. Uses Python to clean, validate, and analyze procurement datasets, detect anomalies, evaluate defect rates, and generate vendor performance metrics for supply chain decision making.",
+   "url": "https://github.com/Abhi-109/supplier-quality-logistics-analytics",
+   "homepage": "",
    "stars": 0,
    "forks": 0,
-   "language": "JavaScript"
+   "language": "Jupyter Notebook"
   },
   {
-   "name": "PulseHeap",
+   "name": "financial-analyzer",
    "description": "",
-   "url": "https://github.com/Abhi-109/PulseHeap",
+   "url": "https://github.com/Abhi-109/financial-analyzer",
    "homepage": "",
    "stars": 0,
    "forks": 0,
@@ -70,15 +115,6 @@
    "language": "HTML"
   },
   {
-   "name": "file-opener",
-   "description": "",
-   "url": "https://github.com/Abhi-109/file-opener",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "language": null
-  },
-  {
    "name": "codelens",
    "description": "",
    "url": "https://github.com/Abhi-109/codelens",
@@ -88,115 +124,57 @@
    "language": "JavaScript"
   },
   {
-   "name": "Abhi-109",
+   "name": "file-opener",
    "description": "",
-   "url": "https://github.com/Abhi-109/Abhi-109",
+   "url": "https://github.com/Abhi-109/file-opener",
    "homepage": "",
    "stars": 0,
    "forks": 0,
    "language": null
   },
   {
-   "name": "Retail-Sales-Forecasting",
+   "name": "PulseHeap",
    "description": "",
-   "url": "https://github.com/Abhi-109/Retail-Sales-Forecasting",
+   "url": "https://github.com/Abhi-109/PulseHeap",
    "homepage": "",
-   "stars": 1,
+   "stars": 0,
+   "forks": 0,
+   "language": null
+  },
+  {
+   "name": "Pulse-Heap",
+   "description": "",
+   "url": "https://github.com/Abhi-109/Pulse-Heap",
+   "homepage": "https://abhi-109.github.io/Pulse-Heap/",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript"
+  },
+  {
+   "name": "constellate",
+   "description": "Map the night sky of research: daily arXiv papers, embedded, clustered into topics, and shown on an interactive star-map, with a weekly AI digest.",
+   "url": "https://github.com/Abhi-109/constellate",
+   "homepage": "https://constellate-orcin.vercel.app",
+   "stars": 0,
    "forks": 0,
    "language": "Python"
   },
   {
-   "name": "financial-analyzer",
-   "description": "",
-   "url": "https://github.com/Abhi-109/financial-analyzer",
-   "homepage": "",
+   "name": "Abhi-109.github.io",
+   "description": "Personal portfolio: data analysis, machine learning and software projects",
+   "url": "https://github.com/Abhi-109/Abhi-109.github.io",
+   "homepage": "https://abhishekportfolio-orcin.vercel.app",
    "stars": 0,
    "forks": 0,
-   "language": null
-  },
-  {
-   "name": "supplier-quality-logistics-analytics",
-   "description": "Data analytics project focused on supplier quality and logistics operations. Uses Python to clean, validate, and analyze procurement datasets, detect anomalies, evaluate defect rates, and generate vendor performance metrics for supply chain decision making.",
-   "url": "https://github.com/Abhi-109/supplier-quality-logistics-analytics",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "language": "Jupyter Notebook"
-  },
-  {
-   "name": "last-mile-route-deviation-analytics",
-   "description": "Analysis of planned vs actual last-mile delivery routes to quantify efficiency loss and operational deviations.",
-   "url": "https://github.com/Abhi-109/last-mile-route-deviation-analytics",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "language": "Jupyter Notebook"
-  },
-  {
-   "name": "olist-sql-analytics",
-   "description": "SQL analytics project on e-commerce transactions focusing on customer behavior, revenue trends, and business performance using MySQL.",
-   "url": "https://github.com/Abhi-109/olist-sql-analytics",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "language": null
-  },
-  {
-   "name": "JobConnect-Frontend",
-   "description": "",
-   "url": "https://github.com/Abhi-109/JobConnect-Frontend",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "language": "HTML"
-  },
-  {
-   "name": "Resume_Job_matcher",
-   "description": "",
-   "url": "https://github.com/Abhi-109/Resume_Job_matcher",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "language": "Jupyter Notebook"
-  },
-  {
-   "name": "Code-Exploration",
-   "description": "",
-   "url": "https://github.com/Abhi-109/Code-Exploration",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "language": "Jupyter Notebook"
+   "language": "TypeScript"
   }
  ],
- "warnings": [
-  "fetch: 403 Client Error: rate limit exceeded for url: https://api.github.com/users/Abhi-109"
- ],
- "generated_at": "2026-12-18T14:11:23.546138+00:00",
+ "warnings": [],
+ "generated_at": "2026-12-19T11:21:12.850666+00:00",
  "calendar": {
-  "total": 336,
+  "total": 344,
   "weeks": [
    [
-    {
-     "date": "2025-12-14",
-     "count": 0,
-     "level": 0
-    },
-    {
-     "date": "2025-12-15",
-     "count": 0,
-     "level": 0
-    },
-    {
-     "date": "2025-12-16",
-     "count": 0,
-     "level": 0
-    },
-    {
-     "date": "2025-12-17",
-     "count": 0,
-     "level": 0
-    },
     {
      "date": "2025-12-18",
      "count": 0,
@@ -274,34 +252,34 @@
     {
      "date": "2026-01-01",
      "count": 12,
-     "level": 3
+     "level": 0
     },
     {
      "date": "2026-01-02",
      "count": 10,
-     "level": 2
+     "level": 0
     },
     {
      "date": "2026-01-03",
      "count": 8,
-     "level": 2
+     "level": 0
     }
    ],
    [
     {
      "date": "2026-01-04",
      "count": 5,
-     "level": 1
+     "level": 0
     },
     {
      "date": "2026-01-05",
      "count": 3,
-     "level": 1
+     "level": 0
     },
     {
      "date": "2026-01-06",
      "count": 1,
-     "level": 1
+     "level": 0
     },
     {
      "date": "2026-01-07",
@@ -649,7 +627,7 @@
     {
      "date": "2026-03-13",
      "count": 3,
-     "level": 1
+     "level": 0
     },
     {
      "date": "2026-03-14",
@@ -676,7 +654,7 @@
     {
      "date": "2026-03-18",
      "count": 1,
-     "level": 1
+     "level": 0
     },
     {
      "date": "2026-03-19",
@@ -792,7 +770,7 @@
     {
      "date": "2026-04-09",
      "count": 1,
-     "level": 1
+     "level": 0
     },
     {
      "date": "2026-04-10",
@@ -824,7 +802,7 @@
     {
      "date": "2026-04-15",
      "count": 2,
-     "level": 1
+     "level": 0
     },
     {
      "date": "2026-04-16",
@@ -898,7 +876,7 @@
     {
      "date": "2026-04-29",
      "count": 1,
-     "level": 1
+     "level": 0
     },
     {
      "date": "2026-04-30",
@@ -972,7 +950,7 @@
     {
      "date": "2026-05-13",
      "count": 2,
-     "level": 1
+     "level": 0
     },
     {
      "date": "2026-05-14",
@@ -1209,7 +1187,7 @@
     {
      "date": "2026-06-27",
      "count": 2,
-     "level": 1
+     "level": 0
     }
    ],
    [
@@ -1744,12 +1722,12 @@
     {
      "date": "2026-10-06",
      "count": 6,
-     "level": 2
+     "level": 0
     },
     {
      "date": "2026-10-07",
      "count": 1,
-     "level": 1
+     "level": 0
     },
     {
      "date": "2026-10-08",
@@ -1764,14 +1742,14 @@
     {
      "date": "2026-10-10",
      "count": 3,
-     "level": 1
+     "level": 0
     }
    ],
    [
     {
      "date": "2026-10-11",
      "count": 2,
-     "level": 1
+     "level": 0
     },
     {
      "date": "2026-10-12",
@@ -1781,54 +1759,54 @@
     {
      "date": "2026-10-13",
      "count": 1,
-     "level": 1
+     "level": 0
     },
     {
      "date": "2026-10-14",
      "count": 1,
-     "level": 1
+     "level": 0
     },
     {
      "date": "2026-10-15",
      "count": 2,
-     "level": 1
+     "level": 0
     },
     {
      "date": "2026-10-16",
      "count": 3,
-     "level": 1
+     "level": 0
     },
     {
      "date": "2026-10-17",
      "count": 32,
-     "level": 4
+     "level": 0
     }
    ],
    [
     {
      "date": "2026-10-18",
      "count": 3,
-     "level": 1
+     "level": 0
     },
     {
      "date": "2026-10-19",
      "count": 14,
-     "level": 3
+     "level": 0
     },
     {
      "date": "2026-10-20",
      "count": 4,
-     "level": 1
+     "level": 0
     },
     {
      "date": "2026-10-21",
      "count": 1,
-     "level": 1
+     "level": 0
     },
     {
      "date": "2026-10-22",
      "count": 4,
-     "level": 1
+     "level": 0
     },
     {
      "date": "2026-10-23",
@@ -1838,19 +1816,19 @@
     {
      "date": "2026-10-24",
      "count": 31,
-     "level": 4
+     "level": 0
     }
    ],
    [
     {
      "date": "2026-10-25",
      "count": 20,
-     "level": 4
+     "level": 0
     },
     {
      "date": "2026-10-26",
      "count": 14,
-     "level": 3
+     "level": 0
     },
     {
      "date": "2026-10-27",
@@ -1865,24 +1843,24 @@
     {
      "date": "2026-10-29",
      "count": 7,
-     "level": 2
+     "level": 0
     },
     {
      "date": "2026-10-30",
      "count": 14,
-     "level": 3
+     "level": 0
     },
     {
      "date": "2026-10-31",
      "count": 4,
-     "level": 1
+     "level": 0
     }
    ],
    [
     {
      "date": "2026-11-01",
      "count": 2,
-     "level": 1
+     "level": 0
     },
     {
      "date": "2026-11-02",
@@ -1892,12 +1870,12 @@
     {
      "date": "2026-11-03",
      "count": 1,
-     "level": 1
+     "level": 0
     },
     {
      "date": "2026-11-04",
      "count": 3,
-     "level": 1
+     "level": 0
     },
     {
      "date": "2026-11-05",
@@ -1907,7 +1885,7 @@
     {
      "date": "2026-11-06",
      "count": 1,
-     "level": 1
+     "level": 0
     },
     {
      "date": "2026-11-07",
@@ -2003,12 +1981,12 @@
     {
      "date": "2026-11-24",
      "count": 16,
-     "level": 3
+     "level": 0
     },
     {
      "date": "2026-11-25",
      "count": 7,
-     "level": 2
+     "level": 0
     },
     {
      "date": "2026-11-26",
@@ -2060,24 +2038,24 @@
     {
      "date": "2026-12-05",
      "count": 13,
-     "level": 3
+     "level": 0
     }
    ],
    [
     {
      "date": "2026-12-06",
      "count": 22,
-     "level": 4
+     "level": 0
     },
     {
      "date": "2026-12-07",
      "count": 11,
-     "level": 2
+     "level": 0
     },
     {
      "date": "2026-12-08",
      "count": 7,
-     "level": 2
+     "level": 0
     },
     {
      "date": "2026-12-09",
@@ -2092,19 +2070,19 @@
     {
      "date": "2026-12-11",
      "count": 5,
-     "level": 1
+     "level": 0
     },
     {
      "date": "2026-12-12",
      "count": 16,
-     "level": 3
+     "level": 0
     }
    ],
    [
     {
      "date": "2026-12-13",
      "count": 9,
-     "level": 2
+     "level": 0
     },
     {
      "date": "2026-12-14",
@@ -2124,20 +2102,24 @@
     {
      "date": "2026-12-17",
      "count": 2,
-     "level": 1
+     "level": 0
     },
     {
      "date": "2026-12-18",
-     "count": 3,
-     "level": 1
+     "count": 8,
+     "level": 0
     },
-    null
+    {
+     "date": "2026-12-19",
+     "count": 3,
+     "level": 0
+    }
    ]
   ]
  },
  "streaks": {
-  "total": 336,
-  "current": 2,
+  "total": 344,
+  "current": 3,
   "longest": 10
  }
 }
