@@ -170,7 +170,7 @@
   }
  ],
  "warnings": [],
- "generated_at": "2026-12-20T11:28:39.291816+00:00",
+ "generated_at": "2026-12-21T13:58:00.628407+00:00",
  "calendar": {
   "total": 344,
   "weeks": [
@@ -2103,13 +2103,18 @@
      "date": "2026-12-20",
      "count": 0,
      "level": 0
+    },
+    {
+     "date": "2026-12-21",
+     "count": 0,
+     "level": 0
     }
    ]
   ]
  },
  "streaks": {
   "total": 344,
-  "current": 3,
+  "current": 0,
   "longest": 10
  }
 }
